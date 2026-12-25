@@ -1,0 +1,4 @@
+{
+  "name": "codespace-xray",
+  "postStartCommand": "bash ${containerWorkspaceFolder}/../.devcontainer/postStart.sh"
+}
